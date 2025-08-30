@@ -1,0 +1,16 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    vector<string>s = {"monday","tuesday","wednesday","thursday","friday","saturday","sunday"};
+string a,b;cin>>a>>b;
+int ind1,ind2;
+for(int i=0;i<7;i++){
+    if(s[i]==a) ind1=i;
+    if(s[i]==b) ind2=i;
+}
+if((ind1+28)%7==ind2 || (ind1+31)%7==ind2 || (ind1+30)%7==ind2)
+cout<<"YES"<<endl;
+else cout<<"NO"<<endl;
+return 0;
+}
